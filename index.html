@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar">
+<script>
+    alert("مرحباً بكم في موقع لوفينغ هومز للعناية بالحيوانات الأليفة!");
+  </script>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الصفحة الرئيسية</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    #main-content {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* تصميم شريط البحث */
+    #search-bar {
+      width: 100%;
+      max-width: 400px;
+      padding: 8px;
+      margin: 10px auto;
+      display: block;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .highlight {
+      background-color: yellow;
+    }
+  </style>
+</head>
+
+<body>
+  <header> <div class="الصفحة الاولى">
+      <div class="الشعار">
+        <a href="الصفحة الرئيسية.html">
+        <img src="الصور/الشعار.png" alt="شعار الموقع" class="logo"title="شعار الموقع" />
+        </a>
+      </div>
+      <h1 class="site-title">موقع لوفينغ هومز للعناية بالحيواناتة</h1>
+      <div class="spacer"></div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="الصفحة الرئيسية.html">الصفحة الرئيسية</a>
+    <a href="الغرف والمرافق الداخلية.html">الغرف والمرافق</a>
+    <a href="صالة الحلاقة والمنتجع.html">العناية والاهتمام</a>
+    <a href="الخدمات البيطرية والتوصيل.html">الخدمات البيطرية</a>
+    <a href="المراعي والأنشطة الخارجية.html">المراعي والانشطة</a>
+    <a href="الحزم المقدمة.html">الحزم المقدمة</a>
+    <a href="الحزم المخصصة.html">الحزم المخصصة</a>
+    <a href="اتصل بنا.html">اتصل بنا</a>
+    <a href="نموذج الحجز.html">نموذج الحجز</a>
+
+    <div class="تكبير">
+      <button onclick="increaseText()">+</button>
+      <button onclick="normalText()">()</button>
+      <button onclick="decreaseText()">-</button>
+      <button onclick="startReading()">ابدأ القراءة</button>
+      <button onclick="stopReading()">أوقف القراءة</button>
+    </div>
+  </nav>
+ <div style="display: flex; justify-content: center; align-items: center;">
+    <video width="100%" height="100%" controls autoplay muted>
+      <source src="الفيديوهات/فيديو.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="اسم الموقع" id="main-content">
+
+    <input type="text" id="search-bar" placeholder="ابحث عن الكلب أو الخدمة..." onkeyup="searchContent()" />
+
+    <div class="section-box">
+      <h2>نبذة تعريفية عن لوفينغ هومز</h2>
+      <p>لوفينغ هومز هو فندق متخصص في استقبال الحيوانات الأليفة وتقديم الرعاية الشاملة والمتكاملة لها نحن نؤمن بأن حيوانك الأليف يستحق أفضل رعاية ممكنة في بيئة آمنة ومريحة وفاخرة فريقنا المتخصص يعمل بكل جد واهتمام لضمان سعادة وراحة كل حيوان أليف يقيم معنا</p>
+    </div>
+
+    <div class="section-box">
+      <h2>الغرض من الموقع</h2>
+      <p>الغرض الأساسي من موقع لوفينغ هومز هو الترويج لخدماتنا المتميزة وتقديم معلومات شاملة عن جميع الخدمات والمنتجات التي نقدمها للعملاء نهدف إلى توفير تجربة رائعة لحيوانك الأليف من خلال خدمات متكاملة تشمل الإقامة الفاخرة والرعاية البيطرية والتجميل والأنشطة الترفيهية</p>
+    </div>
+
+    <div class="section-box">
+      <h2>الخدمات والمنتجات</h2>
+      <ul>
+        <li>الغرف والمرافق الداخلية غرف مجهزة بأنظمة تدفئة وتبريد تحت الأرضية وشاشات تلفزيون وحظيرة لعب داخلية</li>
+        <li>صالة الحلاقة والمنتجع خدمات تجميل احترافية ومنطقة استرخاء وجلسات تنظيف شاملة</li>
+        <li>الخدمات البيطرية رعاية بيطرية متاحة 24 ساعة يوميا مع فحوصات دورية</li>
+        <li>خدمة التوصيل نقل آمن من وإلى منزلك بسيارات مجهزة خصيصا</li>
+        <li>المراعي والأنشطة الخارجية مساحات خضراء آمنة وأنشطة ممتعة وتمشيات يومية</li>
+        <li>حزم متنوعة خيارات تناسب جميع الاحتياجات والميزانيات</li>
+      </ul>
+    </div>
+
+    <div class="section-box">
+      <h2>آخر الأخبار والتحديثات</h2>
+      <p>لدينا قائمة من الخدمات والبرامج الجديدة التي نريد مشاركتها مع عملائنا الكرام سوف نقوم بتحديث الموقع بشكل مستمر بأحدث الخدمات والعروض الخاصة الموقع يتضمن صور وفيديوهات توضيحية لجميع الخدمات والمرافق لتتمكن من رؤية ما نقدمه بشكل واضح</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>جميع الحقوق محفوظة 2026</p>
+    <div class="social-icons">
+      <a href="https://www.tiktok.com" target="_blank"><img src="الصور/تيك.jpg" alt="تيك" /></a>
+      <a href="https://instagram.com" target="_blank"><img src="الصور/انستا.png" alt="انستا" /></a>
+      <a href="https://facebook.com" target="_blank"><img src="الصور/فيس.jpg" alt="فيس" /></a>
+    </div>
+  </footer>
+
+  <script>
+    function increaseText() {
+      document.getElementById("main-content").style.fontSize = "20px";
+    }
+
+    function normalText() {
+      document.getElementById("main-content").style.fontSize = "18px";
+    }
+
+    function decreaseText() {
+      document.getElementById("main-content").style.fontSize = "16px";
+    }
+
+    const synth = window.speechSynthesis;
+
+    function startReading() {
+      if (synth.speaking) synth.cancel();
+      let text = Array.from(document.querySelectorAll("#main-content p, #main-content li, #main-content h1, #main-content h2, #main-content h3"))
+        .map(el => el.innerText).join(". ");
+      if (text) {
+        let utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = "ar-SA";
+        synth.speak(utterance);
+      }
+    }
+
+    function stopReading() {
+      if (synth.speaking) synth.cancel();
+    }
+
+    function searchContent() {
+      let input = document.getElementById("search-bar").value.toLowerCase();
+      let content = document.getElementById("main-content");
+
+      content.querySelectorAll(".highlight").forEach(el => {
+        el.classList.remove("highlight");
+      });
+
+      if (input === "") return;
+
+      let elements = content.querySelectorAll("p, li, h2, h3");
+      elements.forEach(el => {
+        if (el.innerText.toLowerCase().includes(input)) {
+          el.classList.add("highlight");
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

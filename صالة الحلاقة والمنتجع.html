@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صالة الحلاقة والمنتجع</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<header>
+  <div class="header-container">
+    <div class="logo-box">
+      <a href="الصفحة الرئيسية.html">
+        <img src="الصور/الشعار.png" alt="شعار الموقع" class="logo"title="شعار الموقع" />
+      </a>
+    </div>
+    <h1 class="site-title">موقع لوفينغ هومز للعناية بالحيوانات الأليفة</h1>
+    <div class="spacer"></div>
+  </div>
+</header>
+
+<nav>
+
+<a href="الصفحة الرئيسية.html">الصفحة الرئيسية</a>
+<a href="الغرف والمرافق الداخلية.html">الغرف والمرافق</a>
+<a href="صالة الحلاقة والمنتجع.html">العناية والاهتمام</a>
+<a href="الخدمات البيطرية والتوصيل.html">الخدمات البيطرية</a>
+<a href="المراعي والأنشطة الخارجية.html">المراعي والانشطة</a>
+<a href="الحزم المقدمة.html">الحزم المقدمة</a>
+<a href="الحزم المخصصة.html">الحزم المخصصة</a>
+<a href="اتصل بنا.html">اتصل بنا</a>
+<a href="نموذج الحجز.html">نموذج الحجز</a>
+
+<div class="zoom-buttons">
+<button onclick="document.body.style.zoom='150%'">+</button>
+<button onclick="document.body.style.zoom='100%'">()</button>
+<button onclick="document.body.style.zoom='50%'">-</button>
+<button onclick="startReading()">ابدأ القراءة</button>
+<button onclick="stopReading()">أوقف القراءة</button>
+</div>
+
+</nav>
+
+<div class="content-wrapper" id="main-content">
+
+<div class="section-box">
+<h2>صالة الحلاقة الاحترافية</h2>
+<div class="room-content">   
+<img src="الصور/حلاقة.png" alt="حلاقه" />
+<div class="room-text">
+<ul>
+<li>حلاقة احترافية مخصصة لكل نوع وسلالة</li>
+<li>تصفيف أنيق ومناسب لشكل الحيوان</li>
+<li>استخدام أدوات حديثة وآمنة</li>
+<li>معاملة لطيفة وحنونة طوال الجلسة</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="section-box">
+<h2>جلسات التنظيف الشاملة</h2>
+<div class="room-content">
+<img src="الصور/حمام.png" alt="حمام" />
+<div class="room-text">
+<ul>
+<li>استحمام عميق بمنتجات طبيعية معتمدة</li>
+<li>تنظيف شامل لإزالة الأوساخ والروائح</li>
+<li>تجفيف احترافي وآمن</li>
+<li>تمشيط بعناية لإزالة العقد والشعر الميت</li>
+<li>تقليم الأظافر والعناية بالأذنين</li>
+<li>علاجات مغذية للشعر والجلد</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="section-box">
+<h2>منطقة الاسترخاء</h2>
+<div class="room-content">
+<img src="الصور/لعب.jpg" alt="لعب" />
+<div class="room-text">
+<ul>
+<li>أسرّة فاخرة ناعمة ومريحة</li>
+<li>موسيقى هادئة ومهدئة</li>
+<li>إضاءة خافتة ومريحة للعيون</li>
+<li>روائح طبيعية مهدئة ومريحة</li>
+<li>مراقبة مستمرة من الطاقم</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="final-buttons">
+<button onclick="window.location.href='نموذج الحجز.html'">حجز</button>
+</div>
+
+</div>
+
+<footer>
+<p>جميع الحقوق محفوظة © 2026</p>
+
+<div class="social-icons">
+      <a href="https://www.tiktok.com" target="_blank"><img src="الصور/تيك.jpg" alt="تيك" /></a>
+      <a href="https://instagram.com" target="_blank"><img src="الصور/انستا.png" alt="انستا" /></a>
+      <a href="https://facebook.com" target="_blank"><img src="الصور/فيس.jpg" alt="فيس" /></a>
+</div>
+<script>
+const synth = window.speechSynthesis;
+
+function startReading() {
+  if (synth.speaking) synth.cancel();
+  let text = Array.from(document.querySelectorAll(".content-wrapper p, .content-wrapper li, .content-wrapper label, .content-wrapper h1, .content-wrapper h2, .content-wrapper h3"))
+                  .map(el => el.innerText).join(". ");
+  if (text) synth.speak(new SpeechSynthesisUtterance(text, {lang:"ar-SA"}));
+}
+
+function stopReading() {
+  if (synth.speaking) synth.cancel();
+}
+</script>
+
+</footer>
+</body>
+</html>

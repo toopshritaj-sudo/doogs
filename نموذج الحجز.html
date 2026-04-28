@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نموذج الحجز</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo-box">
+      <a href="الصفحة الرئيسية.html">
+        <img src="الصور/الشعار.png" alt="شعار الموقع" class="logo"title="شعار الموقع" />
+      </a>
+    </div>
+    <h1 class="site-title">موقع لوفينغ هومز للعناية بالحيوانات الأليفة</h1>
+    <div class="spacer"></div>
+  </div>
+</header>
+
+<nav>
+  <a href="الصفحة الرئيسية.html">الصفحة الرئيسية</a>
+  <a href="الغرف والمرافق الداخلية.html">الغرف والمرافق</a>
+  <a href="صالة الحلاقة والمنتجع.html">العناية والاهتمام</a>
+  <a href="الخدمات البيطرية والتوصيل.html">الخدمات البيطرية</a>
+  <a href="المراعي والأنشطة الخارجية.html">المراعي والانشطة</a>
+  <a href="الحزم المقدمة.html">الحزم المقدمة</a>
+  <a href="الحزم المخصصة.html">الحزم المخصصة</a>
+  <a href="اتصل بنا.html">اتصل بنا</a>
+  <a href="نموذج الحجز.html">نموذج الحجز</a>
+
+  <div class="zoom-buttons">
+    <button onclick="document.body.style.zoom='150%'">+</button>
+    <button onclick="document.body.style.zoom='100%'">()</button>
+    <button onclick="document.body.style.zoom='50%'">-</button>
+    <button onclick="startReading()">ابدأ القراءة</button>
+    <button onclick="stopReading()">أوقف القراءة</button>
+  </div>
+</nav>
+
+<div class="content-wrapper">
+
+<form onsubmit="showMessage(event)">
+
+  <div class="section">
+    <label for="name">الاسم الكامل</label>
+    <input type="text" id="name" name="name" required>
+  </div>
+
+  <div class="section">
+    <label for="phone">رقم الهاتف</label>
+    <input type="tel" id="phone" name="phone" required>
+  </div>
+
+  <div class="section">
+    <label for="date">التاريخ</label>
+    <input type="date" id="date" name="date" required>
+  </div>
+
+  <!-- الخدمات -->
+  <div class="section">
+    <label>اختر الخدمات المطلوبة</label>
+
+    <fieldset>
+      <legend>الغرف والمرافق</legend>
+      <label><input type="checkbox" name="services" value="تدفئة وتبريد تحت الأرضية"> تدفئة وتبريد تحت الأرضية</label>
+      <label><input type="checkbox" name="services" value="شاشات التلفزيون"> شاشات التلفزيون</label>
+      <label><input type="checkbox" name="services" value="حظيرة اللعب الداخلية"> حظيرة اللعب الداخلية</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>العناية والاهتمام</legend>
+      <label><input type="checkbox" name="services" value="صالة الحلاقة"> صالة الحلاقة الاحترافية</label>
+      <label><input type="checkbox" name="services" value="جلسات التنظيف"> جلسات التنظيف الشاملة</label>
+      <label><input type="checkbox" name="services" value="منطقة الاسترخاء"> منطقة الاسترخاء</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>الخدمات البيطرية</legend>
+      <label><input type="checkbox" name="services" value="فحص طبي شامل"> الفحص الطبي الشامل</label>
+      <label><input type="checkbox" name="services" value="تقديم الأدوية"> تقديم الأدوية والعلاج</label>
+      <label><input type="checkbox" name="services" value="خدمة التوصيل"> خدمة التوصيل والنقل</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>المراعي والأنشطة</legend>
+      <label><input type="checkbox" name="services" value="المراعي الخارجية"> المراعي الخارجية الآمنة</label>
+      <label><input type="checkbox" name="services" value="التمشية في الغابات"> التمشية في الغابات</label>
+      <label><input type="checkbox" name="services" value="مساحة العشب"> مساحة العشب الخاصة</label>
+      <label><input type="checkbox" name="services" value="مسار الرشاقة"> مسار الرشاقة</label>
+      <label><input type="checkbox" name="services" value="أنشطة خارجية إضافية"> الأنشطة الخارجية الإضافية</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>الحزم</legend>
+      <label><input type="checkbox" name="services" value="الحزمة المميزة"> الحزمة المميزة</label>
+      <label><input type="checkbox" name="services" value="الحزمة الكلاسيكية"> الحزمة الكلاسيكية</label>
+      <label><input type="checkbox" name="services" value="حزمة اليوم"> حزمة اليوم</label>
+    </fieldset>
+  </div>
+
+  <div class="section">
+    <label for="message">رسالتك</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+  </div>
+
+  <button type="submit" class="submit-btn">إرسال</button>
+
+</form>
+
+</div>
+
+<footer>
+  <p>جميع الحقوق محفوظة © 2026</p>
+
+  <div class="social-icons">
+      <a href="https://www.tiktok.com" target="_blank"><img src="الصور/تيك.jpg" alt="تيك" /></a>
+      <a href="https://instagram.com" target="_blank"><img src="الصور/انستا.png" alt="انستا" /></a>
+      <a href="https://facebook.com" target="_blank"><img src="الصور/فيس.jpg" alt="فيس" /></a>
+  </div>
+</footer>
+
+<script>
+const synth = window.speechSynthesis;
+let utterance;
+
+function startReading() {
+  if (synth.speaking) synth.cancel();
+
+  const wrapper = document.querySelector(".content-wrapper");
+  let textToRead = "";
+
+  wrapper.querySelectorAll("p, li, label").forEach(el => {
+    textToRead += el.innerText + ". ";
+  });
+
+  utterance = new SpeechSynthesisUtterance(textToRead);
+  utterance.lang = "ar-SA";
+  utterance.rate = 1;
+  synth.speak(utterance);
+}
+
+function stopReading() {
+  if (synth.speaking) synth.cancel();
+}
+
+function showMessage(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const date = document.getElementById("date").value;
+  const message = document.getElementById("message").value;
+
+  const selectedServices = [];
+  document.querySelectorAll('input[name="services"]:checked').forEach(cb => {
+    selectedServices.push(cb.value);
+  });
+
+  alert(
+    `تم إرسال الرسالة بنجاح!\n\n` +
+    `الاسم: ${name}\n` +
+    `رقم الهاتف: ${phone}\n` +
+    `التاريخ: ${date}\n` +
+    `الخدمات المختارة: ${selectedServices.join(", ")}\n` +
+    `الرسالة: ${message}`
+  );
+
+  document.querySelector("form").reset();
+}
+</script>
+
+</body>
+</html>
